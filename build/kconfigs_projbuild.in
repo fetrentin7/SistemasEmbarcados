@@ -1,0 +1,6 @@
+source "C:/Users/Fernando/esp/v5.5.1/esp-idf/components/bootloader/Kconfig.projbuild"
+source "C:/Users/Fernando/esp/v5.5.1/esp-idf/components/esp_app_format/Kconfig.projbuild"
+source "C:/Users/Fernando/esp/v5.5.1/esp-idf/components/esp_rom/Kconfig.projbuild"
+source "C:/Users/Fernando/esp/v5.5.1/esp-idf/components/esptool_py/Kconfig.projbuild"
+source "C:/Users/Fernando/esp/v5.5.1/esp-idf/components/partition_table/Kconfig.projbuild"
+source "C:/SistemasEmbarcados/hello_world/components/esp-idf-sx127x/lora/Kconfig.projbuild"
